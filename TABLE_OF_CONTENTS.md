@@ -99,7 +99,7 @@ Chapter 3. Defining the Classical Genres of Swahili-Language Poetry. Pages 151-3
 
 ## [Chapitre IV. Structure métrique des compositions de Mathias E. Mnyampala](chapter_04/1.md)
 
-Chapter 4. The Metrical Structure of Mathias E. Mnyampala’s Compositions. Pages 325-678. [Zenodo](https://doi.org/10.5281/zenodo.25638153)
+Chapter 4. The Metrical Structure of Mathias E. Mnyampala’s Compositions. Pages 325-678. [Zenodo](https://doi.org/10.5281/zenodo.25638774)
 
 - [1. Structure métrique du Diwani ya Mnyampala](chapter_04/1.md#1-structure-métrique-du-diwani-ya-mnyampala), p. 325
   - [a. Le Diwani en chiffres](chapter_04/1.md#a-le-diwani-en-chiffres), p. 326
@@ -232,7 +232,7 @@ Bibliography, Filmography and Webography. Pages 768-798. [Zenodo](https://doi.or
 
 ## [Première annexe. Analyses métriques détaillées](appendix_1/1-5.md)
 
-Appendix 1. Detailed Metrical Analyses. Pages 799-948. [Zenodo](https://doi.org/10.5281/zenodo.25638161)
+Appendix 1. Detailed Metrical Analyses. Pages 799-948. [Zenodo](https://doi.org/10.5281/zenodo.25638775)
 
 - [Première annexe : analyses métriques détaillées](appendix_1/1-5.md#première-annexe--analyses-métriques-détaillées), p. 801
   - [1. Le genre WIMBO](appendix_1/1-5.md#1-le-genre-wimbo), p. 801

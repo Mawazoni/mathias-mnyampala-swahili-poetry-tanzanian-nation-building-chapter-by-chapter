@@ -47,7 +47,7 @@ The [detailed table of contents](TABLE_OF_CONTENTS.md) links to the sections of 
   - [2. Le genre SHAIRI, section g : étude comparative](chapter_03/2g.md), pp. 256-272
   - [3. Les mers et leurs courants, « bahari na mikondo yake » : les autres genres classiques d’expression swahilie](chapter_03/3.md), pp. 273-309
   - [4. Synthèse](chapter_03/4.md), pp. 310-324
-- Chapter 4. The Metrical Structure of Mathias E. Mnyampala’s Compositions / Chapitre IV. Structure métrique des compositions de Mathias E. Mnyampala, pp. 325-678 ([Zenodo](https://doi.org/10.5281/zenodo.25638153))
+- Chapter 4. The Metrical Structure of Mathias E. Mnyampala’s Compositions / Chapitre IV. Structure métrique des compositions de Mathias E. Mnyampala, pp. 325-678 ([Zenodo](https://doi.org/10.5281/zenodo.25638774))
   - [1. Structure métrique du Diwani ya Mnyampala](chapter_04/1.md), pp. 325-369
   - [2. Les Mashairi ya vidato ou « mashairi en entailles »](chapter_04/2.md), pp. 370-379
   - [3. Adaptations des Psaumes et des Evangiles dans des compositions de genre UTENZI](chapter_04/3.md), pp. 380-397
@@ -65,7 +65,7 @@ The [detailed table of contents](TABLE_OF_CONTENTS.md) links to the sections of 
   - [C. Religion et politique : le fondement théologique de la TANU et de la déclaration d’Arusha](chapter_05/C.md), pp. 732-752
 - [Conclusion](conclusion.md), pp. 753-767 ([Zenodo](https://doi.org/10.5281/zenodo.25638157))
 - [Bibliography, Filmography and Webography / Bibliographie, filmographie et webographie](bibliography.md), pp. 768-798 ([Zenodo](https://doi.org/10.5281/zenodo.25638159))
-- Appendix 1. Detailed Metrical Analyses / Première annexe. Analyses métriques détaillées, pp. 799-948 ([Zenodo](https://doi.org/10.5281/zenodo.25638161))
+- Appendix 1. Detailed Metrical Analyses / Première annexe. Analyses métriques détaillées, pp. 799-948 ([Zenodo](https://doi.org/10.5281/zenodo.25638775))
   - [1 à 5. Les genres WIMBO, UTUMBUIZO, DURA MANDHUMA/INKISHAFI, WAJIWAJI et MSISITIZO](appendix_1/1-5.md), pp. 799-833
   - [6. Le genre SHAIRI dans le Diwani ya Mnyampala](appendix_1/6.md), pp. 834-848
   - [7. Le genre SHAIRI et le style des MASHAIRI YA VIDATO « mashairi en entailles »](appendix_1/7.md), pp. 849-869

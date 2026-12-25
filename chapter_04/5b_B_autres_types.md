@@ -9,7 +9,7 @@ defended_on: 2013-01-18
 section: "5. Le genre NGONJERA, section b, B : autres types"
 pages: 633-666
 language: French, with texts in Swahili
-doi_of_this_part: https://doi.org/10.5281/zenodo.25638153
+doi_of_this_part: https://doi.org/10.5281/zenodo.25638774
 doi_of_the_thesis: https://doi.org/10.5281/zenodo.19852143
 table_of_contents: https://doi.org/10.5281/zenodo.25638143
 bibliography: https://doi.org/10.5281/zenodo.25638159
@@ -18,7 +18,7 @@ license: CC BY 4.0
 
 [← Chapitre IV, 5. Le genre NGONJERA, section b, A et B : le ngonjera didactique](5b_A-B_didactique.md) | [Table des matières / Contents](../TABLE_OF_CONTENTS.md) | [Chapitre IV, 5. Le genre NGONJERA, section b, C et D →](5b_C-D.md)
 
-PDF and archived text on Zenodo / PDF et texte archivé sur Zenodo : https://doi.org/10.5281/zenodo.25638153
+PDF and archived text on Zenodo / PDF et texte archivé sur Zenodo : https://doi.org/10.5281/zenodo.25638774
 
 Text of pages 633 to 666 of the thesis. The mark [p. N] shows where printed page N begins. Typing errors have been corrected in this file; the PDF keeps the original pages. To cite a passage, cite the thesis with its page: Roy, M. (2013). *Mathias E. Mnyampala (1917-1969) : poésie d’expression swahilie et construction nationale tanzanienne* [Doctoral dissertation, INALCO]. Zenodo. https://doi.org/10.5281/zenodo.19852143
 
@@ -36,7 +36,9 @@ Les arguments échangés dans la polémique le sont sous la forme de questions e
 
 ##### b. 2. L’échec potentiel du processus de résolution des conflits des palabres
 
-Comme les palabres réels qui sont un processus de résolution des conflits, le succès des palabres artificiels ou *ngonjera* n’est pas garanti. Mathias E. Mnyampala va représenter des *ngonjera* où l’une des dimensions des palabres, la dimension procédurale qui est le fait « d’aller ensemble (*kwenda pamoja*) » n’est pas respectée. Le dialogue est impossible à la base où il se rompt. Loin d’une idéalisation des palabres, Mathias E. Mnyampala va mettre à profit une description réaliste de leur échec potentiel au service d’utilisations politiques qui s’avèrent être contradictoires. L’une est l [p. 634] a propagande idéologique et l’autre la critique interne des modalités d’applications de cette idéologie dans un livre pourtant considéré, par le pouvoir exécutif-même comme un manifeste poétique officiel du socialisme (*Ujamaa*) rédigé par un poète engagé au service de cette cause (MNYAMPALA, M., E., 1970 : pp 1-2).
+Comme les palabres réels qui sont un processus de résolution des conflits, le succès des palabres artificiels ou *ngonjera* n’est pas garanti. Mathias E. Mnyampala va représenter des *ngonjera* où l’une des dimensions des palabres, la dimension procédurale qui est le fait « d’aller ensemble (*kwenda pamoja*) » n’est pas respectée. Le dialogue est impossible à la base où il se rompt. Loin d’une idéalisation des palabres, Mathias E. Mnyampala va mettre à profit une description réaliste de leur échec potentiel au service d’utilisations politiques qui s’avèrent être contradictoires. L’une est la propagande idéologique et l’autre la critique interne des modalités d’applications de cette idéologie dans un livre pourtant considéré, par le pouvoir exécutif-même comme un manifeste poétique officiel du socialisme (*Ujamaa*) rédigé par un poète engagé au service de cette cause (MNYAMPALA, M., E., 1970 : pp 1-2).
+
+[p. 634]
 
 ###### a. Propagande idéologique au service de la théorie socialiste (*Ujamaa*) : l’impossibilité de trouver un point d’équilibre avec les « exploiteurs (*mirija*) »
 

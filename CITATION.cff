@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "To cite this text, please cite the thesis."
+title: "Mathias E. Mnyampala (1917-1969) : poésie d’expression swahilie et construction nationale tanzanienne"
+authors:
+  - family-names: Roy
+    given-names: Mathieu
+    orcid: "https://orcid.org/0000-0001-7684-4355"
+doi: "10.5281/zenodo.19852143"
+repository-code: "https://github.com/Mawazoni/mathias-mnyampala-swahili-poetry-tanzanian-nation-building-chapter-by-chapter"
+license: CC-BY-4.0
+preferred-citation:
+  type: thesis
+  thesis-type: "Doctoral dissertation"
+  title: "Mathias E. Mnyampala (1917-1969) : poésie d’expression swahilie et construction nationale tanzanienne"
+  authors:
+    - family-names: Roy
+      given-names: Mathieu
+      orcid: "https://orcid.org/0000-0001-7684-4355"
+  institution:
+    name: "INALCO"
+  year: 2013
+  doi: "10.5281/zenodo.19852143"

@@ -27,6 +27,8 @@ In the text, the mark [p. N] shows where printed page N begins. To cite a passag
 
 ## Contents / Sommaire
 
+The [summaries of all the parts](SUMMARIES.md) are given in English and in French. / Les [résumés de toutes les parties](SUMMARIES.md) sont donnés en anglais et en français.
+
 The [detailed table of contents](TABLE_OF_CONTENTS.md) links to the sections of the thesis. / La [table des matières détaillée](TABLE_OF_CONTENTS.md) renvoie aux sections de la thèse.
 
 - [Front Matter and Table of Contents / Pages liminaires et table des matières](front_matter.md), pp. 1-28 ([Zenodo](https://doi.org/10.5281/zenodo.25638143))

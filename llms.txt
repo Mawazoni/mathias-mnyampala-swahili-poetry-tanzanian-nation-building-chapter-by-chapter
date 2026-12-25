@@ -2,6 +2,7 @@
 
 > Plain text of the doctoral thesis of Mathieu Roy (INALCO, 2013), in French, part by part. French title: Mathias E. Mnyampala (1917-1969) : poésie d’expression swahilie et construction nationale tanzanienne. Cite the thesis: https://doi.org/10.5281/zenodo.19852143
 
+- [Summaries of all the parts, in English and in French](https://raw.githubusercontent.com/Mawazoni/mathias-mnyampala-swahili-poetry-tanzanian-nation-building-chapter-by-chapter/main/SUMMARIES.md)
 - [Detailed table of contents](https://raw.githubusercontent.com/Mawazoni/mathias-mnyampala-swahili-poetry-tanzanian-nation-building-chapter-by-chapter/main/TABLE_OF_CONTENTS.md)
 
 ## Text

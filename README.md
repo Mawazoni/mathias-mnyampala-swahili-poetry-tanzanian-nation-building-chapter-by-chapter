@@ -9,7 +9,11 @@ The reference version is the one archived on Zenodo, where each part has its own
 - Complete thesis: https://doi.org/10.5281/zenodo.19852143
 - Community *Chapter by Chapter*, with the PDF and the text of each part: https://zenodo.org/communities/mnyampala-thesis-chapter-by-chapter
 
-> Corrigendum: the form of the *Mashairi ya Vidato*, poems with stanzaic chaining, goes back to the poet Muyaka bin Haji al-Ghassaniy (1776–1840) of Mombasa. Its attribution to Mathias E. Mnyampala came from his son, Charles M. Mnyampala. A passage identified in the archives in December 2026 shows that it came first from the poet himself. In the unpublished typescript *Hazina ya Washairi*, The Treasure of the Poets, page 63, he writes that he started the style called "VIDATO" in 1966. See the photograph of the leaf, code hyw63b: <https://doi.org/10.5281/zenodo.25768988>.
+> Corrigendum: Mathias E. Mnyampala did not create the form of the *Mashairi ya Vidato*, poems with stanzaic chaining. The form goes back to the poet Muyaka bin Haji al-Ghassaniy (1776–1840) of Mombasa. Mnyampala revived it in the 20th century. Anna N. Kyamba (2022) pointed this out, following a personal communication from Professor Madumulla. Mathieu Roy verified it in the *Diwani* of Muyaka and corrected the attribution in *The Procrustean Bed* (2026, section 8.5.4, pp. 275–280): https://doi.org/10.5281/zenodo.25618684.
+>
+> The attribution to Mnyampala has two sources. The first is his son, Charles M. Mnyampala. In his foreword to *Maisha ni Kugharimia* (2013, p. xxii), he writes that his father started this style, and that his father explains in *Hazina ya Washairi*, The Treasure of the Poets, that he started it in 1966. The second is the poet himself. On page 63 of the unpublished typescript of *Hazina ya Washairi*, he writes that he started the style called "VIDATO" in 1966. This leaf, code hyw63b, was identified in the archives in December 2026: https://doi.org/10.5281/zenodo.25768988. The foreword is available here: https://doi.org/10.5281/zenodo.19738559.
+>
+> In his thesis (2013, p. 373), Mathieu Roy followed Charles M. Mnyampala, while leaving the question open. The passage is quoted in *The Procrustean Bed* (p. 275): "in the case of the *vidato* style, Mnyampala will be one of the initiators if not the main initiator, we do not know."
 
 ## Présentation en français
 
@@ -17,7 +21,11 @@ Ce dépôt contient le texte de la thèse de doctorat de Mathieu Roy, *Mathias E
 
 Mathias E. Mnyampala est un écrivain, juriste et poète tanzanien. La thèse décrit la métrique et la langue de ses poèmes, les compare à la poésie classique d’expression swahilie des XVIIIe et XIXe siècles, et cherche pourquoi cette poésie a été retenue pour la construction de la nation tanzanienne.
 
-> Corrigendum : la forme des *Mashairi ya Vidato*, poèmes en entailles, remonte au poète Muyaka bin Haji al-Ghassaniy (1776-1840), de Mombasa. Son attribution à Mathias E. Mnyampala venait de son fils, Charles M. Mnyampala. Un passage repéré dans les archives en décembre 2026 montre qu’elle venait d’abord du poète lui-même. Dans le tapuscrit inédit *Hazina ya Washairi*, Le Trésor des poètes, page 63, il écrit avoir commencé en 1966 le style appelé « VIDATO ». Voir la photographie du feuillet, code hyw63b : <https://doi.org/10.5281/zenodo.25768988>.
+> Corrigendum : Mathias E. Mnyampala n’a pas créé la forme des *Mashairi ya Vidato*, poèmes en entailles. Cette forme remonte au poète Muyaka bin Haji al-Ghassaniy (1776-1840), de Mombasa. Mnyampala l’a reprise au XXe siècle. Anna N. Kyamba (2022) l’a signalé, d’après une communication personnelle du professeur Madumulla. Mathieu Roy l’a vérifié dans le *Diwani* de Muyaka et a corrigé l’attribution dans *The Procrustean Bed* (2026, section 8.5.4, p. 275-280) : https://doi.org/10.5281/zenodo.25618684.
+>
+> L’attribution à Mnyampala a deux sources. La première est son fils, Charles M. Mnyampala. Dans sa préface à *Maisha ni Kugharimia* (2013, p. xxii), il écrit que son père a commencé ce style, et que son père explique dans *Hazina ya Washairi*, Le Trésor des poètes, l’avoir commencé en 1966. La seconde est le poète lui-même. À la page 63 du tapuscrit inédit de *Hazina ya Washairi*, il écrit avoir commencé le style nommé « VIDATO » en 1966. Ce feuillet, code hyw63b, a été repéré dans les archives en décembre 2026 : https://doi.org/10.5281/zenodo.25768988. La préface est disponible ici : https://doi.org/10.5281/zenodo.19738559.
+>
+> Dans sa thèse (2013, p. 373), Mathieu Roy suivait Charles M. Mnyampala, tout en laissant la question ouverte : « Dans le cas du style VIDATO, Mnyampala va être l’un des initiateurs, si ce n’est l’initiateur principal, nous ne le savons pas ».
 
 ## How to cite / Pour citer
 

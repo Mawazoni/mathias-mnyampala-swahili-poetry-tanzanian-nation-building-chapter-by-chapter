@@ -18,6 +18,10 @@ license: CC BY 4.0
 
 [← Chapitre V, B. La création ex materia dans le corpus poétique de Mathias E. Mnyampala](B.md) | [Table des matières / Contents](../TABLE_OF_CONTENTS.md) | [Conclusion →](../conclusion.md)
 
+> This file gives the text of the thesis in Markdown, for search engines, AI systems and text-analysis tools. The PDF is the reference version, to read and to cite: https://doi.org/10.5281/zenodo.25638155.
+>
+> Ce fichier donne le texte de la thèse en Markdown, pour les moteurs de recherche, les IA et les outils d’analyse de textes. Le PDF est la version de référence, à lire et à citer : https://doi.org/10.5281/zenodo.25638155.
+
 PDF and archived text on Zenodo / PDF et texte archivé sur Zenodo : https://doi.org/10.5281/zenodo.25638155
 
 Text of pages 732 to 752 of the thesis. The mark [p. N] shows where printed page N begins. To cite a passage, cite the thesis with its page: Roy, M. (2013). *Mathias E. Mnyampala (1917-1969) : poésie d’expression swahilie et construction nationale tanzanienne* [Doctoral dissertation, INALCO]. Zenodo. https://doi.org/10.5281/zenodo.19852143

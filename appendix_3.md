@@ -17,6 +17,10 @@ license: CC BY 4.0
 
 [← Deuxième annexe, 4 et 5. La racine verbale –BISH- ; autres documents](appendix_2/4-5.md) | [Table des matières / Contents](TABLE_OF_CONTENTS.md)
 
+> This file gives the text of the thesis in Markdown, for search engines, AI systems and text-analysis tools. The PDF is the reference version, to read and to cite: https://doi.org/10.5281/zenodo.25638167. The diagrams of the thesis are given as images. Under each image, the same content is given as text, as an alternative.
+>
+> Ce fichier donne le texte de la thèse en Markdown, pour les moteurs de recherche, les IA et les outils d’analyse de textes. Le PDF est la version de référence, à lire et à citer : https://doi.org/10.5281/zenodo.25638167. Les schémas de la thèse sont donnés en images. Sous chaque image, le même contenu est donné en texte, comme alternative.
+
 PDF and archived text on Zenodo / PDF et texte archivé sur Zenodo : https://doi.org/10.5281/zenodo.25638167
 
 Text of pages 1099 to 1124 of the thesis. The mark [p. N] shows where printed page N begins. To cite a passage, cite the thesis with its page: Roy, M. (2013). *Mathias E. Mnyampala (1917-1969) : poésie d’expression swahilie et construction nationale tanzanienne* [Doctoral dissertation, INALCO]. Zenodo. https://doi.org/10.5281/zenodo.19852143
@@ -35,6 +39,11 @@ Nous reprenons le tableau de notre description phonologique du *kiamu*, dialecte
 
 [p. 1100]
 
+![Figure de la page 1100 de la thèse / Figure on page 1100 of the thesis](https://raw.githubusercontent.com/Mawazoni/mathias-mnyampala-swahili-poetry-tanzanian-nation-building-chapter-by-chapter/main/images/page-1100.png)
+
+<details>
+<summary>Texte de cette figure (p. 1100), comme alternative à l’image / Text of this figure, as an alternative to the image</summary>
+
 | Externes |  | Internes |  |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  |  | antérieures |  |  | centrales |  |  | post |  |  |  |  |
@@ -46,6 +55,9 @@ Nous reprenons le tableau de notre description phonologique du *kiamu*, dialecte
 | b | v | ð | d | r | z |  | ʤ | g | sonores |  |  |  |
 | mb | mv | nḍ | nd | nɖ | nz |  | nʤ | ŋg | mi-nasales |  |  | N |
 | m |  | n |  |  | ɲ |  |  | ŋ | nasales totales |  |  |  |
+
+</details>
+
 
 [p. 1101]
 

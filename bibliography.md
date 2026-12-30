@@ -17,6 +17,10 @@ license: CC BY 4.0
 
 [← Conclusion](conclusion.md) | [Table des matières / Contents](TABLE_OF_CONTENTS.md) | [Première annexe, 1 à 5. Les genres WIMBO, UTUMBUIZO, DURA MANDHUMA/INKISHAFI, WAJIWAJI et MSISITIZO →](appendix_1/1-5.md)
 
+> This file gives the text of the thesis in Markdown, for search engines, AI systems and text-analysis tools. The PDF is the reference version, to read and to cite: https://doi.org/10.5281/zenodo.25638159.
+>
+> Ce fichier donne le texte de la thèse en Markdown, pour les moteurs de recherche, les IA et les outils d’analyse de textes. Le PDF est la version de référence, à lire et à citer : https://doi.org/10.5281/zenodo.25638159.
+
 PDF and archived text on Zenodo / PDF et texte archivé sur Zenodo : https://doi.org/10.5281/zenodo.25638159
 
 Text of pages 768 to 798 of the thesis. The mark [p. N] shows where printed page N begins. The mark [Image, p. N] stands for an image, to be seen in the PDF. To cite a passage, cite the thesis with its page: Roy, M. (2013). *Mathias E. Mnyampala (1917-1969) : poésie d’expression swahilie et construction nationale tanzanienne* [Doctoral dissertation, INALCO]. Zenodo. https://doi.org/10.5281/zenodo.19852143

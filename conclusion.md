@@ -17,6 +17,10 @@ license: CC BY 4.0
 
 [← Chapitre V, C. Religion et politique : le fondement théologique de la TANU et de la déclaration d’Arusha](chapter_05/C.md) | [Table des matières / Contents](TABLE_OF_CONTENTS.md) | [Bibliographie, filmographie et webographie →](bibliography.md)
 
+> This file gives the text of the thesis in Markdown, for search engines, AI systems and text-analysis tools. The PDF is the reference version, to read and to cite: https://doi.org/10.5281/zenodo.25638157.
+>
+> Ce fichier donne le texte de la thèse en Markdown, pour les moteurs de recherche, les IA et les outils d’analyse de textes. Le PDF est la version de référence, à lire et à citer : https://doi.org/10.5281/zenodo.25638157.
+
 PDF and archived text on Zenodo / PDF et texte archivé sur Zenodo : https://doi.org/10.5281/zenodo.25638157
 
 Text of pages 753 to 767 of the thesis. The mark [p. N] shows where printed page N begins. To cite a passage, cite the thesis with its page: Roy, M. (2013). *Mathias E. Mnyampala (1917-1969) : poésie d’expression swahilie et construction nationale tanzanienne* [Doctoral dissertation, INALCO]. Zenodo. https://doi.org/10.5281/zenodo.19852143

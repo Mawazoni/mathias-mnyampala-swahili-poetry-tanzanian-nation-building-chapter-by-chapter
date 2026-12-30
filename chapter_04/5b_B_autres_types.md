@@ -18,6 +18,10 @@ license: CC BY 4.0
 
 [← Chapitre IV, 5. Le genre NGONJERA, section b, A et B : le ngonjera didactique](5b_A-B_didactique.md) | [Table des matières / Contents](../TABLE_OF_CONTENTS.md) | [Chapitre IV, 5. Le genre NGONJERA, section b, C et D →](5b_C-D.md)
 
+> This file gives the text of the thesis in Markdown, for search engines, AI systems and text-analysis tools. The PDF is the reference version, to read and to cite: https://doi.org/10.5281/zenodo.25638774. The diagrams of the thesis are given as images. Under each image, the same content is given as text, as an alternative. The tag `kbd` renders the frames of the thesis.
+>
+> Ce fichier donne le texte de la thèse en Markdown, pour les moteurs de recherche, les IA et les outils d’analyse de textes. Le PDF est la version de référence, à lire et à citer : https://doi.org/10.5281/zenodo.25638774. Les schémas de la thèse sont donnés en images. Sous chaque image, le même contenu est donné en texte, comme alternative. La balise `kbd` rend les cadres de la thèse.
+
 PDF and archived text on Zenodo / PDF et texte archivé sur Zenodo : https://doi.org/10.5281/zenodo.25638774
 
 Text of pages 633 to 666 of the thesis. The mark [p. N] shows where printed page N begins. To cite a passage, cite the thesis with its page: Roy, M. (2013). *Mathias E. Mnyampala (1917-1969) : poésie d’expression swahilie et construction nationale tanzanienne* [Doctoral dissertation, INALCO]. Zenodo. https://doi.org/10.5281/zenodo.19852143
@@ -321,21 +325,29 @@ Le rapprochement de la pratique des palabres contre celle de la sorcellerie dans
 
 ###### Reprise d’éléments textuels de la réplique du personnage 3 dans celle du personnage 4 à la manière des *malumbano ya ushairi* « palabres poétiques » réels :
 
+![Figure de la page 658 de la thèse / Figure on page 658 of the thesis](https://raw.githubusercontent.com/Mawazoni/mathias-mnyampala-swahili-poetry-tanzanian-nation-building-chapter-by-chapter/main/images/page-658.png)
+
+<details>
+<summary>Texte de cette figure (p. 658), comme alternative à l’image / Text of this figure, as an alternative to the image</summary>
+
 Répliques :  
 **ASKARI « le policier » (personnage 3)      MKANYAJI « le réprimandeur » (personnage 4**)  
 Eléments extraits :  
-**nawapeleka** **ngomeni**          **wamepelekwa** <b>ngomeni</b>  
+<kbd>**nawapeleka** **ngomeni**</kbd>          <kbd>**wamepelekwa** <b>ngomeni</b></kbd>  
 <b>« je les emmène au fort</b> »        « **ils ont été emmenés au fort** »  
-Nchi **mwatuchafulia**          wa **kuchafua** nchini  
+Nchi <kbd>**mwatuchafulia**</kbd>          wa <kbd>**kuchafua**</kbd> nchini  
 « le pays **vous nous y semer le trouble** »    « **de semer le trouble** dans le pays »  
-mkome na **uchafuzi**          wa **kuchafua** nchini  
+mkome na <kbd>**uchafuzi**</kbd>          wa <kbd>**kuchafua**</kbd> nchini  
 « que vous arrêtiez avec le **désordre** »      « **de semer le trouble** dans le pays »  
-**Nchi** mwatuchafulia          wa kuchafua **nchini**  
+<kbd>**Nchi**</kbd> mwatuchafulia          wa kuchafua <kbd>**nchini**</kbd>  
 « **le pays** vous nous y semer le trouble »    « de semer le trouble **dans le pays** »  
-kuitia **nukusani**          jaza yake **nukusani**  
+kuitia <kbd>**nukusani**</kbd>          jaza yake <kbd>**nukusani**</kbd>  
 « d’y mettre **le malheur** »        « sa récompense est **le malheur** »  
-**mkome** na uchafuzi          ubaya wenu **komeni**  
+<kbd>**mkome**</kbd> na uchafuzi          ubaya wenu <kbd>**komeni**</kbd>  
 « **que vous arrêtiez** avec le désordre »      votre mal **cessez-le**
+
+</details>
+
 
 Par analogie à l’organisation des palabres poétiques (*malumbano ya ushairi*), ces palabres (*ngonjera*) de type dialectique pourraient être analysés de la façon suivante : un élément déclenche les palabres, dans ce texte il s’agit de l’effectuation du mal (*ubaya*) par le guérisseur (*mganga*) et son client chercheur de remède (*mtafuta dawa*). Dans les palabres poétiques (*malumbano ya ushairi*) le déclencheur était la composition et la parution de la fameuse poésie *Raha* « joie » du Cheikh Kaluta Amri Abedi, perçue elle aussi comme moralement (et donc religieusement) mauvaise par certains protagonistes aux palabres. Les palabres ont une dimension agonistique qui les génère, les entretient dans le mouvement. La progression et le dénouement du palabre (*ngonjera*) sont beaucoup plus rapides dans FITINA KAZINI « les querelles au travail » : le caractère mauvais du talisman destiné à rendre fou Filipo est vite reconnu et les sorciers sont incarcérés par ASKARI « le policier » ce qui représente le dénouement du palabre. A la façon des palabres poétiques (*malumbano ya ushairi*) le personnage suivant MKANYAJI « le réprimandeur » s’inscrit dans les palabres en réponse à ASKARI « le policier » dont il reprend par six fois dans sa réplique des éléments de [p. 659] texte. Cette inscription est à la fois une adhésion à la condamnation des deux sorciers et un développement de la notion d’intérêt du pays à la répression de la sorcellerie. Cette dimension de réconciliation et d’unité du groupe est comprise dans les dimensions procédurale et télique des palabres en général, dont les palabres poétiques (*malumbano ya ushairi*) et les palabres comme institution sociale (*Cf* Le mot *ngonjera (cigogo*) et l’institution des palabres chez les *Wanyaugogo* de la région de Dodoma).
 
@@ -398,6 +410,11 @@ Il n’y a qu’une suite de numéros et de salutations correspondantes qui pour
 
 ###### NGONJERA – forme minimale
 
+![Figure de la page 665 de la thèse / Figure on page 665 of the thesis](https://raw.githubusercontent.com/Mawazoni/mathias-mnyampala-swahili-poetry-tanzanian-nation-building-chapter-by-chapter/main/images/page-665.png)
+
+<details>
+<summary>Texte de cette figure (p. 665), comme alternative à l’image / Text of this figure, as an alternative to the image</summary>
+
 **Entrée N**  
 **Présentation/salutation de la personnalité politique N** :
 
@@ -407,6 +424,9 @@ Il n’y a qu’une suite de numéros et de salutations correspondantes qui pour
 N [1-27]    8,**a**(N)-   **a**(N)     **b**(N)  8,**b**(N)  
 8,**a**(N)-        8,**b**(N)  
 refrain : (8-8)=’**Wakati wetu ni huu, kuwajua viongozi**’
+
+</details>
+
 
 Sur le plan de la description strictement formelle, la composition « WAKATI WETU NI HUU » ; « Notre moment est celui-ci » est une suite de vingt-sept strophes de genre SHAIRI associées chacune à un numéro qui se présente en entrée comme l’étaient les noms de personnages écrits avant leurs répliques également structurées par des strophes de genre SHAIRI dans les autres *ngonjera* du recueil. Chaque strophe/*ubeti* N présente deux chaînes de rimes qui lui sont propres (qui dépendent du numéro de N dans notre formalisme), les rimes de valeur sonore **a**(N) unissent les hémistiches octosyllabiques situés à gauche des trois premiers vers et de même pour les rimes de valeur sonore **b**(N) à droite. Le dernier vers est un refrain dans les toutes les strophes/*beti* dont les deux hémistiches ne riment et ne s’insèrent pas nécessairement dans les chaînes de rimes précédentes mais marquent la succession des strophes par leur réitération. Sans ces numéros inscrits au début de chaque strophe/*ubeti*, la composition serait de genre SHAIRI avec 27 strophes/*beti* de quatre vers chacune, chaque vers étant également divisé en deux hémistiches octosyllabiques.
 

@@ -18,6 +18,10 @@ license: CC BY 4.0
 
 [← Chapitre IV, 5. Le genre NGONJERA, section a](5a.md) | [Table des matières / Contents](../TABLE_OF_CONTENTS.md) | [Chapitre IV, 5. Le genre NGONJERA, section b, B : autres types →](5b_B_autres_types.md)
 
+> This file gives the text of the thesis in Markdown, for search engines, AI systems and text-analysis tools. The PDF is the reference version, to read and to cite: https://doi.org/10.5281/zenodo.25638774. The diagrams of the thesis are given as images. Under each image, the same content is given as text, as an alternative.
+>
+> Ce fichier donne le texte de la thèse en Markdown, pour les moteurs de recherche, les IA et les outils d’analyse de textes. Le PDF est la version de référence, à lire et à citer : https://doi.org/10.5281/zenodo.25638774. Les schémas de la thèse sont donnés en images. Sous chaque image, le même contenu est donné en texte, comme alternative.
+
 PDF and archived text on Zenodo / PDF et texte archivé sur Zenodo : https://doi.org/10.5281/zenodo.25638774
 
 Text of pages 586 to 632 of the thesis. The mark [p. N] shows where printed page N begins. To cite a passage, cite the thesis with its page: Roy, M. (2013). *Mathias E. Mnyampala (1917-1969) : poésie d’expression swahilie et construction nationale tanzanienne* [Doctoral dissertation, INALCO]. Zenodo. https://doi.org/10.5281/zenodo.19852143
@@ -228,6 +232,11 @@ La séquence de questions et de réponses, qui comprennent un certain nombre de 
 
 ###### NGONJERA – type didactique :
 
+![Figure de la page 606 de la thèse / Figure on page 606 of the thesis](https://raw.githubusercontent.com/Mawazoni/mathias-mnyampala-swahili-poetry-tanzanian-nation-building-chapter-by-chapter/main/images/page-606.png)
+
+<details>
+<summary>Texte de cette figure (p. 606), comme alternative à l’image / Text of this figure, as an alternative to the image</summary>
+
 **Personnage 1**  
 Question :  
           mètre classique du genre SHAIRI :  
@@ -251,6 +260,9 @@ Adhésion :
 n<sub>3</sub>[1-maxn<sub>3</sub>]    8,**e**(n<sub>3</sub>)-8,**f**(n<sub>3</sub>)  
 8,**e**(n<sub>3</sub>)-8,**f**(n<sub>3</sub>)  
 8-8
+
+</details>
+
 
 Ce modèle couvre la majorité des poèmes de genre NGONJERA du livre premier. N, n<sub>1</sub>, n<sub>2</sub> et n<sub>3</sub> sont des nombres entiers qui prennent leur valeur dans un intervalle compris entre 1 et [p. 607] respectivement maxN, maxn<sub>1</sub>, maxn<sub>2 </sub>et maxn<sub>3.</sub> Le nombre maxN correspond au nombre de fois où les séquences de questions et de réponses entre le personnage 1 et le personnage 2 se répètent avant l’adhésion du personnage 1 aux opinions du personnage 2. Ce nombre est de manière générale peu élevé et fréquemment égal à 1. C’est-à-dire que le NGONJERA est court et que la réponse du personnage 2 est immédiatement suivi d’une adhésion du personnage 1. Les trois parties d’une composition NGONJERA de type didactique que sont la ou les questions, la ou les réponses et l’adhésion sont toutes structurées dans le mètre classique du genre SHAIRI (*Cf* Le genre SHAIRI ). La strophe/*ubeti* est donc composée de quatre vers, également scindés en deux hémistiches. Dans le modèle majoritairement représenté dans le livre, les hémistiches sont octosyllabiques ce qui correspond au courant (*mkondo*) le plus fréquent également dans le corpus poétique d’expression swahilie. Les nombres maxn<sub>1</sub>, maxn<sub>2 </sub>et maxn<sub>3</sub> correspondent au nombre de strophes par réplique. Les répliques peuvent être faites d’une seule strophe/*ubeti* comme elles peuvent être plus longue selon les différents NGONJERA du livre I. Les nombres maxn<sub>1</sub> et maxn<sub>2</sub> sont fonction de N. Ceci signifie que la longueur en termes de nombre de strophes est variable pour un même personnage d’une réplique à l’autre. Par exemple, si maxN=2 il y a deux séries de questions et réponses. Le personnage 1 peut poser une première question en 3 strophes/*beti* et maxn<sub>1</sub>(N=1)=3 et dans la deuxième question (où N atteint sa valeur maximale de maxN=2) la longueur peut être différente ou non, au libre choix du poète. Par exemple la deuxième question peut être plus courte avec une seule strophe/*ubeti*. Alors maxn1(N=2)=1. Enfin les lettres a, b, c, d, e, f désignent la valeur des rimes syllabiques entre hémistiches de même côté. Ces valeurs sonores des rimes sont fonctions de n1 ou n2 ou n3 dont les propres valeurs numériques sont comprises dans un intervalle. Les valeurs de chaînes de rimes à gauche et à droite peuvent donc varier d’une strophe/*ubeti* à l’autre de la même réplique d’un personnage. C’est le cas dans le NGONJERA que nous avons pris comme exemple dans l’analyse métrique. Cette formalisation, qui doit décrire la diversité des compositions du type NGONJERA didactique rencontrées dans le livre rend compte des strophes comme d’unités métriques indépendantes. Ceci n’exclut pas que les valeurs indépendantes des chaînes de rimes soient identiques entre les strophes d’une même réplique mais ce n’est pas le cas général. L’orientation des chaînes de rimes décrite dans le modèle correspond également à la matrice de base, une chaîne à droite et une à gauche le long des trois premiers vers de chaque strophe/*ubeti* que nous pouvons reconstituer comme [p. 608] commune à toutes les strophes de tous les NGONJERA de ce livre. Ensuite des orientations complémentaires peuvent prendre place comme le changement d’orientation des chaînes de rimes de gauche à droite et *vice versa* mais ceci ne peut être formalisé dans le modèle le plus général.
 
@@ -282,6 +294,11 @@ La différence formelle se décrit dans le modèle qui suit :
 
 ###### NGONJERA – type didactique inversé par rejet :
 
+![Figure de la page 611 de la thèse / Figure on page 611 of the thesis](https://raw.githubusercontent.com/Mawazoni/mathias-mnyampala-swahili-poetry-tanzanian-nation-building-chapter-by-chapter/main/images/page-611.png)
+
+<details>
+<summary>Texte de cette figure (p. 611), comme alternative à l’image / Text of this figure, as an alternative to the image</summary>
+
 **Personnage 1**  
 Question[^243] :  
 <b><i>Série</i></b><i> :          idem</i> NGONJERA didactique (voir ci-dessus)  
@@ -302,6 +319,9 @@ Solution        **Rejet** :
 n<sub>4</sub>[1-maxn<sub>4</sub>[^244]]    8,**g**(n<sub>4</sub>)-8,**h**(n<sub>4</sub>)  
 8,**g**(n<sub>4</sub>)-8,**h**(n<sub>4</sub>)  
 8-8
+
+</details>
+
 
 [p. 612]
 
@@ -553,6 +573,12 @@ Quant au modèle général du NGONJERA didactique implicite, ce dernier rend com
 ###### NGONJERA – type didactique implicite
 
 Nous donnons la formule générale qui est strictement isomorphe au type polémique (voir ci-dessous le modèle du NGONJERA de type polémique) :  
+
+![Figure de la page 631 de la thèse / Figure on page 631 of the thesis](https://raw.githubusercontent.com/Mawazoni/mathias-mnyampala-swahili-poetry-tanzanian-nation-building-chapter-by-chapter/main/images/page-631.png)
+
+<details>
+<summary>Texte de cette figure (p. 631), comme alternative à l’image / Text of this figure, as an alternative to the image</summary>
+
 **Personnage 1**  
 Question :
 
@@ -572,6 +598,9 @@ Réponse :
 n<sub>2</sub> [1-maxn<sub>2</sub>(N)]    8,**c**(n<sub>2</sub>)-8,**d**(n<sub>2</sub>)  
 8,**c**(n<sub>2</sub>)-8,**d**(n<sub>2</sub>)  
 8-8
+
+</details>
+
 
 Le chiffre N est un intervalle qui prend sa valeur entre 1 et maxN. maxN indique le nombre de séries de questions/réponses échangées par les deux personnages et la valeur particulière de N indique à quel stade du dialogue, c’est-à-dire à quelle position se situe précisément une question et une réponse. Les chiffres maxn1 et maxn2 varient en fonction de N, ils indiquent la longueur en strophes d’une réplique et la possibilité que les répliques soient de longueurs différentes d’une série à l’autre c’est-à-dire en fonction des valeurs prises par N. Le motif métrique unitaire de la strophe/*ubeti* qui est répété dans les répliques est toujours identique et de genre SHAIRI. Les caractéristiques générales d’une strophe/*ubeti* du genre SHAIRI sont le fait de comporter au moins quatre vers avec chaque [p. 632] vers également scindé en deux hémistiches égaux sur le plan du nombre de syllabes. Enfin les hémistiches à gauche riment entre eux par une syllabe finale homophone et de même pour les hémistiches situés à droite des vers. Le dernier vers présentent des possibilités variables en fonction des orientations de chaînes de rimes à gauche et à droite et de leur devenir, de la présence ou non d’un refrain. Dans le NGONJERA didactique implicite (ou polémique qui est exactement de la même forme) l’unité complexe qu’est la strophe/*ubeti* de genre SHAIRI prend des paramètres particuliers qui sont aussi les plus fréquemment utilisés et les plus connus des poètes : il y a quatre vers par strophe/*ubeti* et le décompte syllabique d’un vers est de deux hémistiches octosyllabiques.
 

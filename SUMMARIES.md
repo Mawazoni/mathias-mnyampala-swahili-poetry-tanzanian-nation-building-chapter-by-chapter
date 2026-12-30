@@ -48,7 +48,7 @@ Pages 70-150. [Text in Markdown / Texte en Markdown](chapter_02/1.md). [PDF on Z
 
 ### Summary in English
 
-Chapter 2 follows the life and the writing of Mathias E. Mnyampala. It draws on his unpublished autobiography, on the biography he wrote of Sheikh Kaluta Amri Abedi, on the colonial press and on interviews. It retraces his youth as a herder and master of the Nindo drum in Ugogo, his schooling at a Catholic mission, where he learned to read and write in 1933, his career in the administration and the courts, his first texts in the newspaper *Mambo Leo* in 1942, his history of the Wagogo and his training as a poet. It also presents the official honors: the state funeral of June 1969, the title of national artist, *Msanii wa Taifa*, in 1987, and the Medal of the United Republic of Tanzania in 1994. The chapter also shows that the building of the nation did not start from a tabula rasa. The national culture is a composite one: it brings together elements chosen from the regional cultures, among them the classical genres of Swahili-language poetry, which are made national without being cut off from their roots on the coast. Finally, it shows that faith and writing were one for this Catholic author, and that the official texts pass over his religious works in silence.
+Chapter 2 follows the life and the writing of Mathias E. Mnyampala. It draws on his unpublished autobiography, on the biography he wrote of Sheikh Kaluta Amri Abedi, on the colonial press and on interviews. It retraces his youth as a herder and master of the Nindo drum in Ugogo, his schooling at a Catholic mission, where he learned to read and write in 1933, his career in the administration and the courts, his first texts in the newspaper *Mambo Leo* in 1942, his history of the Wagogo and his training as a poet. It also presents the official honors: the state funeral of June 1969, the title of *Msanii wa Taifa* in 1987, and the Medal of the United Republic of Tanzania in 1994. The chapter also shows that the building of the nation did not start from a tabula rasa. The national culture is a composite one: it brings together elements chosen from the regional cultures, among them the classical genres of Swahili-language poetry, which are made national without being cut off from their roots on the coast. Finally, it shows that faith and writing were one for this Catholic author, and that the official texts pass over his religious works in silence.
 
 ### Résumé en français
 
@@ -58,7 +58,7 @@ Le chapitre II retrace la vie et l’écriture de Mathias E. Mnyampala. Il s’a
 
 ### Keywords
 
-biography of Mathias E. Mnyampala; Maisha ni Kugharimia, unpublished autobiography; literacy; Catholic missions; Bihawana; Mambo Leo; colonial press; Mau Mau; Wagogo; Nindo drum; Msanii wa Taifa, national artist; Medal of the United Republic of Tanzania; Kaluta Amri Abedi; Ali Hassan Mwinyi; Gregory H. Maddox; Mary Mangwela Mnyampala; national culture; national integration; historical continuity over the longue durée; nationalization of the Swahili language; nationalization of the classical meters; composite culture; East African Literature Bureau; Ujamaa; ngonjera; mtiririko, the flow; msisitizo, the insistence; Waadhi wa Ushairi; Sheria za Kutunga Mashairi na Diwani ya Amri; Shaaban Robert; Charles M. Mnyampala; Julius K. Nyerere; Diwani ya Mnyampala.
+biography of Mathias E. Mnyampala; Maisha ni Kugharimia, unpublished autobiography; literacy; Catholic missions; Bihawana; Mambo Leo; colonial press; Mau Mau; Wagogo; Nindo drum; Msanii wa Taifa; Medal of the United Republic of Tanzania; Kaluta Amri Abedi; Ali Hassan Mwinyi; Gregory H. Maddox; Mary Mangwela Mnyampala; national culture; national integration; historical continuity over the longue durée; nationalization of the Swahili language; nationalization of the classical meters; composite culture; East African Literature Bureau; Ujamaa; ngonjera; mtiririko; msisitizo; Waadhi wa Ushairi; Sheria za Kutunga Mashairi na Diwani ya Amri; Shaaban Robert; Charles M. Mnyampala; Julius K. Nyerere; Diwani ya Mnyampala.
 
 ## Chapter 3. Defining the Classical Genres of Swahili-Language Poetry
 
@@ -76,7 +76,7 @@ Le chapitre III construit les outils de la thèse. Il confronte les définitions
 
 ### Keywords
 
-Swahili metrics; vina, the rhymes; mizani, the measure in syllables; vipande, the parts of the line; mishororo, the lines; utenzi; utendi; shairi; wimbo; utumbuizo; dura mandhuma; inkishafi; wajiwaji; ubeti, the stanza; mikondo, the syllabic currents; oral order and graphic order; Arabic metrics; Persian metrics; Clarissa Vierke; Ibrahim Noor Shariff; Kyallo Wadi Wamitila; Xavier Garnier; Ahmed Sheikh Nabhany; Kaluta Amri Abedi; Julius K. Nyerere; free verse; Sheria za Kutunga Mashairi na Diwani ya Amri; Tungo Zetu; Kamusi ya Ushairi; vina na mizani; vina vya kati, internal rhymes; vina vya katikati, median rhymes; vina vya mwisho, final rhymes; rhyme chain; bahari, the meter; kiwango, the quantity; kituo, the caesura; accentual metrics; metrical foot; short and long syllables; reductionist hypothesis; Ludwig Wittgenstein; Utendi wa Haudaji; takhmisa; J. W. T. Allen; Edward Steere; Carl Gotthilf Büttner; Alice Werner; Ernst Dammann; James Amata Kemoli; Kitula King’ei.
+Swahili metrics; vina; mizani; vipande; mishororo; utenzi; utendi; shairi; wimbo; utumbuizo; dura mandhuma; inkishafi; wajiwaji; ubeti; mikondo; oral order and graphic order; Arabic metrics; Persian metrics; Clarissa Vierke; Ibrahim Noor Shariff; Kyallo Wadi Wamitila; Xavier Garnier; Ahmed Sheikh Nabhany; Kaluta Amri Abedi; Julius K. Nyerere; free verse; Sheria za Kutunga Mashairi na Diwani ya Amri; Tungo Zetu; Kamusi ya Ushairi; vina na mizani; vina vya kati; vina vya katikati; vina vya mwisho; rhyme chain; bahari; kiwango; kituo; accentual metrics; metrical foot; short and long syllables; reductionist hypothesis; Ludwig Wittgenstein; Utendi wa Haudaji; takhmisa; J. W. T. Allen; Edward Steere; Carl Gotthilf Büttner; Alice Werner; Ernst Dammann; James Amata Kemoli; Kitula King’ei.
 
 ## Chapter 4. The Metrical Structure of Mathias E. Mnyampala’s Compositions
 
@@ -94,7 +94,7 @@ Le chapitre IV applique le modèle formel du chapitre III aux poèmes de Mathias
 
 ### Keywords
 
-Diwani ya Mnyampala; shairi; mtiririko, the flow; msisitizo, the insistence; Mashairi ya Vidato; Utenzi wa Zaburi, the Psalms; Utenzi wa Enjili, the Gospels; malumbano ya ushairi, poetic debates; ngonjera; UKUTA, the official association of Swahili-language poets of Tanzania; Hazina ya Washairi; Mary Mangwela Mnyampala; Kaluta Amri Abedi; Khamis Amani Khamis; Mahmoud Hamdouniy; Snow White Akilimali; Romuald M. Mella; Cigogo; villagization; Muyaka bin Haji al-Ghassaniy; national culture; national unity; East African Literature Bureau; colonial press; Ujamaa; TANU; theater; interfaith expression in Swahili; rule of anonymity; rhyme chain; Wimbo wa Zina Zitoto; stanzaic chaining; Natunga Msisitizo; Tungeni Mtiririko; Chombo cha Taifa Letu; Charles M. Mnyampala; Mugyabuso Mlinzi Mulokozi; Julius K. Nyerere.
+Diwani ya Mnyampala; shairi; mtiririko; msisitizo; Mashairi ya Vidato; Utenzi wa Zaburi; Utenzi wa Enjili; malumbano ya ushairi; ngonjera; UKUTA, the official association of Swahili-language poets of Tanzania; Hazina ya Washairi; Mary Mangwela Mnyampala; Kaluta Amri Abedi; Khamis Amani Khamis; Mahmoud Hamdouniy; Snow White Akilimali; Romuald M. Mella; Cigogo; villagization; Muyaka bin Haji al-Ghassaniy; national culture; national unity; East African Literature Bureau; colonial press; Ujamaa; TANU; theater; interfaith expression in Swahili; rule of anonymity; rhyme chain; Wimbo wa Zina Zitoto; stanzaic chaining; Natunga Msisitizo; Tungeni Mtiririko; Chombo cha Taifa Letu; Charles M. Mnyampala; Mugyabuso Mlinzi Mulokozi; Julius K. Nyerere.
 
 ## Chapter 5. Creative Processes and the Political Selection of Mathias E. Mnyampala’s Poetry
 
@@ -112,7 +112,7 @@ Le chapitre V passe de la forme au politique. Pourquoi trois périodes successiv
 
 ### Keywords
 
-ex materia creation; political selection of poetry; Africanization of national culture; nation-building; Azimio la Arusha na Maandiko Matakatifu; Arusha Declaration; TANU; Ujamaa; political theology; ngonjera; mtiririko, the flow; msisitizo, the insistence; Mashairi ya Vidato; Julius K. Nyerere; Rashidi M. Kawawa; Ali Hassan Mwinyi; Muyaka bin Haji al-Ghassaniy; national culture; national unity; national integration; historical continuity over the longue durée; nationalization of the classical meters; Kiswahili sanifu, Standard Swahili; colonial press; villagization; theater; interfaith expression in Swahili; free verse; Ulimwengu ni Sarabi.
+ex materia creation; political selection of poetry; Africanization of national culture; nation-building; Azimio la Arusha na Maandiko Matakatifu; Arusha Declaration; TANU; Ujamaa; political theology; ngonjera; mtiririko; msisitizo; Mashairi ya Vidato; Julius K. Nyerere; Rashidi M. Kawawa; Ali Hassan Mwinyi; Muyaka bin Haji al-Ghassaniy; national culture; national unity; national integration; historical continuity over the longue durée; nationalization of the classical meters; Kiswahili sanifu; colonial press; villagization; theater; interfaith expression in Swahili; free verse; Ulimwengu ni Sarabi.
 
 ## Conclusion
 
@@ -130,7 +130,7 @@ La conclusion réunit les deux versants de la thèse, la forme des poèmes et la
 
 ### Keywords
 
-nation-building; ex materia creation; classical Swahili meters; ngonjera; Africanization of national culture; Swahili city-states; colonial press; Cigogo; Julius K. Nyerere; Rashidi M. Kawawa; national culture; historical continuity over the longue durée; nationalization of the classical meters; Kiswahili sanifu, Standard Swahili; interfaith expression in Swahili.
+nation-building; ex materia creation; classical Swahili meters; ngonjera; Africanization of national culture; Swahili city-states; colonial press; Cigogo; Julius K. Nyerere; Rashidi M. Kawawa; national culture; historical continuity over the longue durée; nationalization of the classical meters; Kiswahili sanifu; interfaith expression in Swahili.
 
 ## Bibliography, Filmography and Webography
 
@@ -156,7 +156,7 @@ Pages 799-948. [Text in Markdown / Texte en Markdown](appendix_1/1-5.md). [PDF o
 
 ### Summary in English
 
-The first appendix gives the full metrical analyses that support Chapters 3 and 4. For each poem or stanza, it sets out the Swahili text, a French translation in most cases, the division into syllables, the values and paths of the rhymes, and the formula of the meter. It covers the classical genres *wimbo*, *utumbuizo*, *dura mandhuma* or *inkishafi* and *wajiwaji*, then the *msisitizo* and the *shairi* of the *Diwani ya Mnyampala*, the *Mashairi ya Vidato*, the religious *utenzi* of Mathias E. Mnyampala, the neo-*utenzi* of Julius K. Nyerere, the poetic debates, *malumbano ya ushairi*, and the *ngonjera* of UKUTA.
+The first appendix gives the full metrical analyses that support Chapters 3 and 4. For each poem or stanza, it sets out the Swahili text, a French translation in most cases, the division into syllables, the values and paths of the rhymes, and the formula of the meter. It covers the classical genres *wimbo*, *utumbuizo*, *dura mandhuma* or *inkishafi* and *wajiwaji*, then the *msisitizo* and the *shairi* of the *Diwani ya Mnyampala*, the *Mashairi ya Vidato*, the religious *utenzi* of Mathias E. Mnyampala, the neo-*utenzi* of Julius K. Nyerere, the *malumbano ya ushairi*, and the *ngonjera* of UKUTA.
 
 ### Résumé en français
 
@@ -166,7 +166,7 @@ La première annexe donne les analyses métriques complètes sur lesquelles s’
 
 ### Keywords
 
-metrical analysis; syllable count; rhyme paths; wimbo; utumbuizo; dura mandhuma; inkishafi; wajiwaji; msisitizo, the insistence; shairi; Mashairi ya Vidato; utenzi; malumbano ya ushairi, poetic debates; ngonjera; Julius K. Nyerere; Kaluta Amri Abedi; Muyaka bin Haji al-Ghassaniy; mtiririko, the flow; rhyme chain; kiwango, the quantity; stanzaic chaining; Natunga Msisitizo; Tungeni Mtiririko; Chombo cha Taifa Letu; Diwani ya Mnyampala.
+metrical analysis; syllable count; rhyme paths; wimbo; utumbuizo; dura mandhuma; inkishafi; wajiwaji; msisitizo; shairi; Mashairi ya Vidato; utenzi; malumbano ya ushairi; ngonjera; Julius K. Nyerere; Kaluta Amri Abedi; Muyaka bin Haji al-Ghassaniy; mtiririko; rhyme chain; kiwango; stanzaic chaining; Natunga Msisitizo; Tungeni Mtiririko; Chombo cha Taifa Letu; Diwani ya Mnyampala.
 
 ## Appendix 2. Extracts from the Mnyampala Archives
 
@@ -202,4 +202,4 @@ La troisième annexe comprend trois parties. La première décrit les phonèmes 
 
 ### Keywords
 
-Swahili phonology; syllable structure; International Phonetic Alphabet; Kuandika juu ya arudhi; arudhi, metrics; glossary of Swahili metrical terms; noun classes; Arabic loanwords; vina, the rhymes; mizani, the measure in syllables; bahari, the meter; kina, the rhyme; ubeti, the stanza; mshororo, the line; kipande, the part; mkondo, the current; kiwango, the quantity; kituo, the caesura; kupindulia, the change of direction; mshuko, the descent; hisabu, the count; urari, the balance; silabi, the syllable; diwani, the poetic anthology.
+Swahili phonology; syllable structure; International Phonetic Alphabet; Kuandika juu ya arudhi; arudhi; glossary of Swahili metrical terms; noun classes; Arabic loanwords; vina; mizani; bahari; kina; ubeti; mshororo; kipande; mkondo; kiwango; kituo; kupindulia; mshuko; hisabu; urari; silabi; diwani.

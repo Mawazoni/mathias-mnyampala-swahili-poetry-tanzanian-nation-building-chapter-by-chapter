@@ -1,6 +1,6 @@
 # Chapter by Chapter, *Mathias E. Mnyampala (1917-1969): Swahili Poetry and Tanzanian Nation-Building*
 
-This repository contains the plain text of the doctoral thesis of Mathieu Roy, *Mathias E. Mnyampala (1917-1969): Swahili Poetry and Tanzanian Nation-Building*, written in French and defended at INALCO, Paris, on January 18, 2013. The text is given part by part, in Markdown files, for readers, search engines, AI systems and text-analysis tools. Typing errors have been corrected in these files; the PDF keeps the original pages.
+This repository contains the plain text of the doctoral thesis of Mathieu Roy, *Mathias E. Mnyampala (1917-1969): Swahili Poetry and Tanzanian Nation-Building*, written in French and defended at INALCO, Paris, on January 18, 2013. The text is given part by part, in Markdown files, for readers, search engines, AI systems and text-analysis tools.
 
 Mathias E. Mnyampala was a Tanzanian writer, lawyer and poet. The thesis describes the meters and the language of his poems, compares them with the classical poetry in the Swahili language of the eighteenth and nineteenth centuries, and asks why this poetry was chosen to help build the Tanzanian nation.
 
@@ -11,7 +11,7 @@ The reference version is the one archived on Zenodo, where each part has its own
 
 ## Présentation en français
 
-Ce dépôt contient le texte de la thèse de doctorat de Mathieu Roy, *Mathias E. Mnyampala (1917-1969) : poésie d’expression swahilie et construction nationale tanzanienne*, soutenue à l’INALCO, à Paris, le 18 janvier 2013. Le texte est donné partie par partie, dans des fichiers Markdown, pour les lecteurs, les moteurs de recherche, les IA et les outils d’analyse de textes. Les fautes de frappe ont été corrigées dans ces fichiers ; le PDF garde les pages d’origine.
+Ce dépôt contient le texte de la thèse de doctorat de Mathieu Roy, *Mathias E. Mnyampala (1917-1969) : poésie d’expression swahilie et construction nationale tanzanienne*, soutenue à l’INALCO, à Paris, le 18 janvier 2013. Le texte est donné partie par partie, dans des fichiers Markdown, pour les lecteurs, les moteurs de recherche, les IA et les outils d’analyse de textes.
 
 Mathias E. Mnyampala est un écrivain, juriste et poète tanzanien. La thèse décrit la métrique et la langue de ses poèmes, les compare à la poésie classique d’expression swahilie des XVIIIe et XIXe siècles, et cherche pourquoi cette poésie a été retenue pour la construction de la nation tanzanienne.
 

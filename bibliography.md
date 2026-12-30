@@ -19,9 +19,9 @@ license: CC BY 4.0
 
 PDF and archived text on Zenodo / PDF et texte archivé sur Zenodo : https://doi.org/10.5281/zenodo.25638159
 
-Text of pages 768 to 798 of the thesis. The mark [p. N] shows where printed page N begins. The mark [Image, p. N] stands for an image, to be seen in the PDF. Typing errors have been corrected in this file; the PDF keeps the original pages. To cite a passage, cite the thesis with its page: Roy, M. (2013). *Mathias E. Mnyampala (1917-1969) : poésie d’expression swahilie et construction nationale tanzanienne* [Doctoral dissertation, INALCO]. Zenodo. https://doi.org/10.5281/zenodo.19852143
+Text of pages 768 to 798 of the thesis. The mark [p. N] shows where printed page N begins. The mark [Image, p. N] stands for an image, to be seen in the PDF. To cite a passage, cite the thesis with its page: Roy, M. (2013). *Mathias E. Mnyampala (1917-1969) : poésie d’expression swahilie et construction nationale tanzanienne* [Doctoral dissertation, INALCO]. Zenodo. https://doi.org/10.5281/zenodo.19852143
 
-Texte des pages 768 à 798 de la thèse. La marque [p. N] indique le début de la page imprimée N. La marque [Image, p. N] remplace une image, à voir dans le PDF. Les fautes de frappe ont été corrigées dans ce fichier ; le PDF garde les pages d’origine.
+Texte des pages 768 à 798 de la thèse. La marque [p. N] indique le début de la page imprimée N. La marque [Image, p. N] remplace une image, à voir dans le PDF.
 
 [p. 768]
 

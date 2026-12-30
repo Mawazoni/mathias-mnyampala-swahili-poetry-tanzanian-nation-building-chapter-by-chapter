@@ -137,7 +137,7 @@ Chapter 4. The Metrical Structure of Mathias E. Mnyampala’s Compositions. Page
     - [1. Le commencement ou noyau initial des palabres poétiques](chapter_04/4A.md#1-le-commencement-ou-noyau-initial-des-palabres-poétiques), p. 408
     - [a. Le déclencheur : Raha « joie » du Cheikh Kaluta Amri Abedi](chapter_04/4A.md#a-le-déclencheur--raha--joie--du-cheikh-kaluta-amri-abedi), p. 408
     - [Modèle métrique général des strophes/beti de « RAHA » ; « joie » du Cheikh Kaluta Amri Abedi](chapter_04/4A.md#modèle-métrique-général-des-strophesbeti-de--raha----joie--du-cheikh-kaluta-amri-abedi), p. 413
-    - [b. Première réponse antagoniste à Raha « joie » : le poème Mtego « piège » de Khamis Amani Khamis (Nyamaume « Animale ») de Dodoma](chapter_04/4A.md#b-première-réponse-antagoniste-à-raha--joie---le-poème-mtego--piège--de-khamis-amani-khamis-nyamaume--animale--de-dodoma), p. 415
+    - [b. Première réponse antagoniste à Raha « joie » : le poème Mtego « piège » de Khamis Amani Khamis (Nyamaume « Animâle ») de Dodoma](chapter_04/4A.md#b-première-réponse-antagoniste-à-raha--joie---le-poème-mtego--piège--de-khamis-amani-khamis-nyamaume--animâle--de-dodoma), p. 415
     - [Modèle métrique général des strophes/beti de « MTEGO » ; « le piège » Khamis Amani Khamis](chapter_04/4A.md#modèle-métrique-général-des-strophesbeti-de--mtego----le-piège--khamis-amani-khamis), p. 416
     - [c. Deuxième réponse antagoniste à Raha « joie » : quatre poèmes de genre SHAIRI de Mahmoud Hamdouniy (Jitu-Kali « Méchant-Ôgre ») de Dodoma :](chapter_04/4A.md#c-deuxième-réponse-antagoniste-à-raha--joie---quatre-poèmes-de-genre-shairi-de-mahmoud-hamdouniy-jitu-kali--méchant-ôgre--de-dodoma-), p. 417
     - [Modèle métrique général des strophes/beti de « DUNIA DUARA » ; « le monde est un cercle » de Mahmoud Hamdouniy (Jitu-Kali)](chapter_04/4A.md#modèle-métrique-général-des-strophesbeti-de--dunia-duara----le-monde-est-un-cercle--de-mahmoud-hamdouniy-jitu-kali), p. 418
@@ -281,7 +281,7 @@ Appendix 1. Detailed Metrical Analyses. Pages 799-948. [Zenodo](https://doi.org/
     - [9. Relations formelles entre les textes de NI WAADHI USHAIRI (M. E. Mnyampala) et DHANA (K. A. Abedi)](appendix_1/10.md#relations-formelles-entre-les-textes-de-ni-waadhi-ushairi-m-e-mnyampala-et-dhana-k-a-abedi), p. 929
   - [11. Ngonjera za UKUTA « ngonjera de l’UKUTA »](appendix_1/11.md#11-ngonjera-za-ukuta--ngonjera-de-lukuta-), p. 935
     - [1. Sielewi Azimio « je ne comprends pas la déclaration »](appendix_1/11.md#1-sielewi-azimio--je-ne-comprends-pas-la-déclaration-), p. 935
-      - [Analyse métrique détaillée](appendix_1/11.md#analyse-métrique-détaillée), p. 935
+      - [Analyse métrique détailée](appendix_1/11.md#analyse-métrique-détailée), p. 935
     - [2. Ngonjera didactiques : noms des personnages impliquant une relation de subordination et liste de ces ngonjera (premier livre des NGONJERA de l’UKUTA)](appendix_1/11.md#2-ngonjera-didactiques--noms-des-personnages-impliquant-une-relation-de-subordination-et-liste-de-ces-ngonjera-premier-livre-des-ngonjera-de-lukuta), p. 941
     - [3. Liste des ngonjera du type didactique implicite](appendix_1/11.md#3-liste-des-ngonjera-du-type-didactique-implicite), p. 944
     - [4. Ngonjera didactique implicite : actualisation du modèle général dans le cas de « HAWA NDIO WATU GANI ? »](appendix_1/11.md#4-ngonjera-didactique-implicite--actualisation-du-modèle-général-dans-le-cas-de--hawa-ndio-watu-gani--), p. 945
@@ -399,7 +399,7 @@ Appendix 2. Extracts from the Mnyampala Archives. Pages 949-1098. [Zenodo](https
   - [Mission à Dodoma,2009, entretiens avec Charles M. Mnyampala au sujet du sens du mot « ngonjera » en cigogo et en kiswahili](appendix_2/2-3.md#mission-à-dodoma2009-entretiens-avec-charles-m-mnyampala-au-sujet-du-sens-du-mot--ngonjera--en-cigogo-et-en-kiswahili), p. 1047
     - [Première séquence VID\_CMM (entretiens avec Charles Mnyampala)](appendix_2/2-3.md#première-séquence-vid_cmm-entretiens-avec-charles-mnyampala), p. 1047
     - [Deuxième séquence VID\_CMM (entretiens avec Charles Mnyampala)](appendix_2/2-3.md#deuxième-séquence-vid_cmm-entretiens-avec-charles-mnyampala), p. 1053
-  - [Mission à Dar es Salaam (2010) : enregistrement de deux poèmes chantés de genre SHAIRI de Mnyampala accompagnés de leurs textes](appendix_2/2-3.md#mission-à-dar-es-salaam-2010--enregistrement-de-deux-poèmes-chantés-de-genre-shairi-de-mnyampala-accompagnés-de-leurs-textes), p. 1061
+  - [Mission à Dar es Salaam (2010) : enregistrement de deux poèmes chantés de genre SHAIRI de Mnyampala accompagnés de leur textes](appendix_2/2-3.md#mission-à-dar-es-salaam-2010--enregistrement-de-deux-poèmes-chantés-de-genre-shairi-de-mnyampala-accompagnés-de-leur-textes), p. 1061
 - [4. La racine verbale –BISH- et ses dérivés dans les dictionnaires mono- ou bilingues](appendix_2/4-5.md#4-la-racine-verbale-bish--et-ses-dérivés-dans-les-dictionnaires-mono--ou-bilingues), p. 1067
 - [5. Autres documents](appendix_2/4-5.md#5-autres-documents), p. 1073
   - [a. Journaux](appendix_2/4-5.md#a-journaux), p. 1073

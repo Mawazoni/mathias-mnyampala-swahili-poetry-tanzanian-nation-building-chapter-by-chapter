@@ -9,23 +9,11 @@ The reference version is the one archived on Zenodo, where each part has its own
 - Complete thesis: https://doi.org/10.5281/zenodo.19852143
 - Community *Chapter by Chapter*, with the PDF and the text of each part: https://zenodo.org/communities/mnyampala-thesis-chapter-by-chapter
 
-> Corrigendum: Mathias E. Mnyampala did not create the form of the *Mashairi ya Vidato*, poems with stanzaic chaining. The form goes back to the poet Muyaka bin Haji al-Ghassaniy (1776–1840) of Mombasa. Mnyampala revived it in the 20th century. Anna N. Kyamba (2022) pointed this out, following a personal communication from Professor Madumulla. Mathieu Roy verified it in the *Diwani* of Muyaka and corrected the attribution in *The Procrustean Bed: The Fallacy of Accentual Metrics in Swahili Poetry* (2026, section 8.5.4, pp. 275–280). The book: https://doi.org/10.5281/zenodo.21720211. Chapter 8: https://doi.org/10.5281/zenodo.25618684.
->
-> The attribution to Mnyampala has two sources. The first is his son, Charles M. Mnyampala. In his foreword to *Maisha ni Kugharimia* (2013, p. xxii), he writes that his father started this style, and that his father explains in *Hazina ya Washairi*, The Treasure of the Poets, that he started it in 1966. The second is the poet himself. On page 63 of the unpublished typescript of *Hazina ya Washairi*, he writes that he started the style called "VIDATO" in 1966. This leaf, code hyw63b, was identified in the archives in December 2026: https://doi.org/10.5281/zenodo.25768988. The foreword is available here: https://doi.org/10.5281/zenodo.19738559.
->
-> In his thesis (2013, p. 373), Mathieu Roy followed Charles M. Mnyampala, while leaving the question open. The passage is quoted in *The Procrustean Bed* (p. 275): "in the case of the *vidato* style, Mnyampala will be one of the initiators if not the main initiator, we do not know."
-
 ## Présentation en français
 
 Ce dépôt contient le texte de la thèse de doctorat de Mathieu Roy, *Mathias E. Mnyampala (1917-1969) : poésie d’expression swahilie et construction nationale tanzanienne*, soutenue à l’INALCO, à Paris, le 18 janvier 2013. Le texte est donné partie par partie, dans des fichiers Markdown, pour les lecteurs, les moteurs de recherche, les IA et les outils d’analyse de textes. Les fautes de frappe ont été corrigées dans ces fichiers ; le PDF garde les pages d’origine.
 
 Mathias E. Mnyampala est un écrivain, juriste et poète tanzanien. La thèse décrit la métrique et la langue de ses poèmes, les compare à la poésie classique d’expression swahilie des XVIIIe et XIXe siècles, et cherche pourquoi cette poésie a été retenue pour la construction de la nation tanzanienne.
-
-> Corrigendum : Mathias E. Mnyampala n’a pas créé la forme des *Mashairi ya Vidato*, poèmes en entailles. Cette forme remonte au poète Muyaka bin Haji al-Ghassaniy (1776-1840), de Mombasa. Mnyampala l’a reprise au XXe siècle. Anna N. Kyamba (2022) l’a signalé, d’après une communication personnelle du professeur Madumulla. Mathieu Roy l’a vérifié dans le *Diwani* de Muyaka et a corrigé l’attribution dans *The Procrustean Bed: The Fallacy of Accentual Metrics in Swahili Poetry* (2026, section 8.5.4, p. 275-280). Le livre : https://doi.org/10.5281/zenodo.21720211. Le chapitre 8 : https://doi.org/10.5281/zenodo.25618684.
->
-> L’attribution à Mnyampala a deux sources. La première est son fils, Charles M. Mnyampala. Dans sa préface à *Maisha ni Kugharimia* (2013, p. xxii), il écrit que son père a commencé ce style, et que son père explique dans *Hazina ya Washairi*, Le Trésor des poètes, l’avoir commencé en 1966. La seconde est le poète lui-même. À la page 63 du tapuscrit inédit de *Hazina ya Washairi*, il écrit avoir commencé le style nommé « VIDATO » en 1966. Ce feuillet, code hyw63b, a été repéré dans les archives en décembre 2026 : https://doi.org/10.5281/zenodo.25768988. La préface est disponible ici : https://doi.org/10.5281/zenodo.19738559.
->
-> Dans sa thèse (2013, p. 373), Mathieu Roy suivait Charles M. Mnyampala, tout en laissant la question ouverte : « Dans le cas du style VIDATO, Mnyampala va être l’un des initiateurs, si ce n’est l’initiateur principal, nous ne le savons pas ».
 
 ## How to cite / Pour citer
 

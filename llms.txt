@@ -4,6 +4,7 @@
 
 - [Summaries of all the parts, in English and in French](https://raw.githubusercontent.com/Mawazoni/mathias-mnyampala-swahili-poetry-tanzanian-nation-building-chapter-by-chapter/main/SUMMARIES.md)
 - [Detailed table of contents](https://raw.githubusercontent.com/Mawazoni/mathias-mnyampala-swahili-poetry-tanzanian-nation-building-chapter-by-chapter/main/TABLE_OF_CONTENTS.md)
+- [Dataset: Swahili Poetry in Classical Meters](https://huggingface.co/datasets/Mawazoni/swahili-poetry-classical-meters): stanzas analyzed in Appendix 1 of the thesis and in The Procrustean Bed, with syllables, rhymes, matrices, links between stanzas, and exercises
 
 ## Text
 

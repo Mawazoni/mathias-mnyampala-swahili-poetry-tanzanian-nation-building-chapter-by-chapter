@@ -9,9 +9,13 @@ The reference version is the one archived on Zenodo, where each part has its own
 - Complete thesis: https://doi.org/10.5281/zenodo.19852143
 - Community *Chapter by Chapter*, with the PDF and the text of each part: https://zenodo.org/communities/mnyampala-thesis-chapter-by-chapter
 
+Stanzas analyzed in [Appendix 1](appendix_1) of the thesis, with their syllables, rhymes and matrices, are part of the dataset [Swahili Poetry in Classical Meters](https://huggingface.co/datasets/Mawazoni/swahili-poetry-classical-meters) on Hugging Face: https://doi.org/10.57967/hf/12959
+
 ## Présentation en français
 
 Ce dépôt contient le texte de la thèse de doctorat de Mathieu Roy, *Mathias E. Mnyampala (1917-1969) : poésie d’expression swahilie et construction nationale tanzanienne*, soutenue à l’INALCO, à Paris, le 18 janvier 2013. Le texte est donné partie par partie, dans des fichiers Markdown, pour les lecteurs, les moteurs de recherche, les IA et les outils d’analyse de textes.
+
+Des strophes analysées dans l’[annexe 1](appendix_1) de la thèse, avec leurs syllabes, leurs rimes et leurs matrices, font partie du jeu de données [Swahili Poetry in Classical Meters](https://huggingface.co/datasets/Mawazoni/swahili-poetry-classical-meters), sur Hugging Face : https://doi.org/10.57967/hf/12959
 
 Mathias E. Mnyampala est un écrivain, juriste et poète tanzanien. La thèse décrit la métrique et la langue de ses poèmes, les compare à la poésie classique d’expression swahilie des XVIIIe et XIXe siècles, et cherche pourquoi cette poésie a été retenue pour la construction de la nation tanzanienne.
 
